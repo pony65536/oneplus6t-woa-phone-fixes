@@ -1,0 +1,47 @@
+{
+  "purpose": "Temporary qcauddev850 EarTest6 + SlotFix2 patches A (fn0x30 scan ignores [+0x18]) + A2 (0x768e8 normal path even when 0x25 entry [+4]!=0).",
+  "source_package": "staged-pkg/AUDDev-EarTest6",
+  "driver_ver": "12/22/2026,1.0.10730.0017",
+  "hardware_id": "ADCM\\QCOM0240",
+  "rollback": "restore oem97.inf (EarTest6) via pnputil /delete-driver <published oemXX of this pkg> /uninstall /force",
+  "patch": [
+    {
+      "rva": "0x7de88",
+      "old": "281940b9",
+      "new": "06000014",
+      "note": "fn30 scan: if slot[+4]==0 -> found (skip [+0x18] check)"
+    },
+    {
+      "rva": "0x7de8c",
+      "old": "a8000034",
+      "new": "1f2003d5",
+      "note": "nop"
+    },
+    {
+      "rva": "0x769a8",
+      "old": "480c0035",
+      "new": "1f2003d5",
+      "note": "patch A2: nop cbnz w8,#0x76b30 in 0x768e8 -> always take normal device-id lookup path"
+    }
+  ],
+  "orig_sha256": "ec602aff371ecaa203ec3d7869688f65acf5c178d088b7d53e0c5e66132cf06a",
+  "patched_sha256": "2045bbf5e3deb7baaa257af2510e2c39bdda4a5f9d543a88558b54c2e63c6240",
+  "files": {
+    "qcauddev850.sys": {
+      "size": 625288,
+      "sha256": "2045bbf5e3deb7baaa257af2510e2c39bdda4a5f9d543a88558b54c2e63c6240"
+    },
+    "qcauddev850_eartest6_slotfix2.cat": {
+      "size": 3149,
+      "sha256": "4cacfd5aa0425de6a558c75faf10f70ed4b2233a68801743a439f953f33fc810"
+    },
+    "qcauddev850_eartest6_slotfix2.inf": {
+      "size": 7176,
+      "sha256": "170359a6416af54da4fee211cf28f3bae07b2b095495630a11cf5a7f75a4d1da"
+    },
+    "qcwdsp850.mbn": {
+      "size": 2139519,
+      "sha256": "558967beaa18ef247508fb883aaa4baefc54fbdb40b05c64161f42f589c770c5"
+    }
+  }
+}

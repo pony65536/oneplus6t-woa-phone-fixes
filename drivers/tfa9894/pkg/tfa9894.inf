@@ -1,0 +1,83 @@
+;/*++
+; tfa9894.inf — Fajita TFA9894 smart amplifier driver (KMDF), ACPI\SPBT3403
+;--*/
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider    = %ProviderName%
+DriverVer   = 12/25/2026,2.0.0.2
+CatalogFile = tfa9894.cat
+PnpLockDown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %DiskName%
+
+[SourceDisksFiles]
+tfa9894.sys = 1
+tfa-volume-svc.exe = 1
+
+[Manufacturer]
+%ProviderName% = Standard,NTARM64
+
+[Standard.NTARM64]
+%DeviceDesc% = Tfa9894_Device, ACPI\SPBT3403
+
+[Tfa9894_Device.NT]
+CopyFiles = Drivers_Dir
+
+[Tfa9894_Device.NT.HW]
+AddReg = Tfa9894_Security_Reg
+
+[Tfa9894_Security_Reg]
+HKR,,Security,,"D:P(A;;GA;;;BA)(A;;GA;;;SY)"
+
+[Drivers_Dir]
+tfa9894.sys
+tfa-volume-svc.exe
+
+[Tfa9894_Device.NT.Services]
+AddService = tfa9894, 0x00000002, Tfa9894_Service_Inst
+; A separate SCM service, started immediately after installation.
+AddService = TfaVolumeService, 0x00000800, TfaVolume_Service_Inst
+
+[Tfa9894_Service_Inst]
+DisplayName   = %ServiceDesc%
+ServiceType   = 1
+StartType     = 3
+ErrorControl  = 1
+ServiceBinary = %13%\tfa9894.sys
+
+[TfaVolume_Service_Inst]
+DisplayName   = %VolumeServiceDesc%
+Description   = %VolumeServiceInfo%
+ServiceType   = 0x10
+StartType     = 2
+ErrorControl  = 1
+ServiceBinary = %13%\tfa-volume-svc.exe
+Dependencies  = AudioSrv,AudioEndpointBuilder
+FailureActions = TfaVolume_FailureActions
+
+[TfaVolume_FailureActions]
+ResetPeriod = 86400
+Action = 1,1000
+Action = 1,5000
+Action = 1,15000
+
+[Tfa9894_Device.NT.Wdf]
+KmdfService = tfa9894, Tfa9894_WdfSect
+
+[Tfa9894_WdfSect]
+KmdfLibraryVersion = 1.25
+
+[Strings]
+ProviderName = "WOA Fajita Research"
+DiskName     = "Fajita TFA9894 Amplifier Driver Installation Disk"
+DeviceDesc   = "Fajita TFA9894 Smart Amplifier (ATF)"
+ServiceDesc  = "Fajita TFA9894 Smart Amplifier Driver"
+VolumeServiceDesc = "Fajita Speaker Volume"
+VolumeServiceInfo = "Synchronizes the Windows speaker endpoint with the TFA9894 amplifier."

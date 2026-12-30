@@ -1,0 +1,54 @@
+{
+  "purpose": "WinRef ACDB with device 0x45 switched to native QUAD_MI2S_RX schema (cat 0x12A50, 48B 0x113B7, port 0x1006)",
+  "source_package": "staged-pkg/ACSP-WinRef",
+  "speaker_source": "offline-i2s-20261222/Speaker_cal.acdb",
+  "extension_id": "3282F2C8-526D-42FF-AEB0-2E1A1FA3B075",
+  "driver_ver": "12/22/2026,1.0.10730.0011",
+  "hardware_id": "SLM1\\VEN_QCOM&DEV_023F&SUBSYS_RENEGA0E",
+  "files": {
+    "Bluetooth_cal.acdb": {
+      "size": 112834,
+      "sha256": "b7fac0fdc92105a85dd6d1769bc51b44faa93ef8753bdb9ce4ca91a48eda7dd7"
+    },
+    "Codec_cal.acdb": {
+      "size": 8790,
+      "sha256": "2ac3f6a5bf961de85a80eb1fa6cee900dc5b22992e6f46752a6730fff60b1314"
+    },
+    "General_cal.acdb": {
+      "size": 153447,
+      "sha256": "06b9a0f6ac659729e452c27ed6c9abb7dd22d72875c39d15b88b5725f338ac89"
+    },
+    "Global_cal.acdb": {
+      "size": 13211,
+      "sha256": "2551043ab638a88d4e5f087c5162c30fa6e869add82e4289259d7e82c1e92197"
+    },
+    "Handset_cal.acdb": {
+      "size": 298028,
+      "sha256": "872daf724397166ebd5ed94b1521d4d9b857d71be81068f6bdc5e629014e7ed9"
+    },
+    "Hdmi_cal.acdb": {
+      "size": 13709,
+      "sha256": "f04b9e834d80dd21087ac4731846a73a662207460c96114dcd9f059d365369b6"
+    },
+    "Headset_cal.acdb": {
+      "size": 357338,
+      "sha256": "c5904a9296d765e0365e06a7365388b6fdf3594e4179dbbc348142c1f9edf76d"
+    },
+    "Speaker_cal.acdb": {
+      "size": 307674,
+      "sha256": "bafe05ddfc06ca77996ec28371b3d997327ad6840aa4d3415c70850f6d5255e1"
+    },
+    "qcacsp_mtp850_winref_i2s.cat": {
+      "size": 6190,
+      "sha256": "b13c280eb811442e4a311fc3b59394fee394c68c9923c36574c6133063929e39"
+    },
+    "qcacsp_mtp850_winref_i2s.inf": {
+      "size": 6230,
+      "sha256": "ead9f2702ad1d26f36ea9be95fe647d277a4d43bb7642d9c5b2fb0e0362ea6d9"
+    },
+    "workspaceFile.qwsp": {
+      "size": 196564,
+      "sha256": "fdd4e144d32d1a9a94763bc762be249c38a5d1bd35a235e7fad8058c85370cc6"
+    }
+  }
+}

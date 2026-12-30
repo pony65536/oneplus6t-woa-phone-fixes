@@ -1,0 +1,17 @@
+{
+  "Purpose": "TrimWave + allow speaker endpoint as default (NeverSetAsDefaultEndpoint 0x107->0x00000000)",
+  "BasedOn": "Speaker-Fajita-TrimWave",
+  "ExtensionId": "{B7A5F0F6-1B0E-4B7E-9C4F-7E3A6F9A0007}",
+  "DriverVer": "12/23/2026,1.0.3.1",
+  "Change": "HKR,\"EP\\0\",%NeverSetAsDefaultEndpoint%,0x00010001,0x107 -> HKR,\"EP\\0\",%NeverSetAsDefaultEndpoint%,0x00010001,0x00000000",
+  "Files": {
+    "qcaudminiport_fajita_speaker_trimwave2.cat": {
+      "size": 2226,
+      "sha256": "59e6d8be951bfe4ec74b45901713a1a5104a875adb8b443d3ae5c4d5bb3301fb"
+    },
+    "qcaudminiport_fajita_speaker_trimwave2.inf": {
+      "size": 12638,
+      "sha256": "61e4c4f5e5285bef54201a1902ff75c6b1430374b9c4ed68d6f1dfb73e1be830"
+    }
+  }
+}

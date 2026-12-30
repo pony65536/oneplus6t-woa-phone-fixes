@@ -1,0 +1,61 @@
+﻿;/*++
+; tfadiag.inf — TFA9894 stage-1 diagnostic (I2C read/write regs + GPIO69 control), ACPI\SPBT3403
+;--*/
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider    = %ProviderName%
+DriverVer   = 12/23/2026,1.0.0.2
+CatalogFile = tfadiag.cat
+PnpLockDown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %DiskName%
+
+[SourceDisksFiles]
+tfadiag.sys = 1
+
+[Manufacturer]
+%ProviderName% = Standard,NTARM64
+
+[Standard.NTARM64]
+%DeviceDesc% = Tfadiag_Device, ACPI\SPBT3403
+
+[Tfadiag_Device.NT]
+CopyFiles = Drivers_Dir
+
+[Tfadiag_Device.NT.HW]
+AddReg = Tfadiag_Security_Reg
+
+[Tfadiag_Security_Reg]
+HKR,,Security,,"D:P(A;;GA;;;BA)(A;;GA;;;SY)"
+
+[Drivers_Dir]
+tfadiag.sys
+
+[Tfadiag_Device.NT.Services]
+AddService = tfadiag, 0x00000002, Tfadiag_Service_Inst
+
+[Tfadiag_Service_Inst]
+DisplayName   = %ServiceDesc%
+ServiceType   = 1
+StartType     = 3
+ErrorControl  = 1
+ServiceBinary = %13%\tfadiag.sys
+
+[Tfadiag_Device.NT.Wdf]
+KmdfService = tfadiag, Tfadiag_WdfSect
+
+[Tfadiag_WdfSect]
+KmdfLibraryVersion = 1.25
+
+[Strings]
+ProviderName = "WOA Fajita Research"
+DiskName     = "SPB TFA9894 ID Probe Installation Disk"
+DeviceDesc   = "Fajita TFA9894 Stage-1 Diagnostic (I2C RW + GPIO69)"
+ServiceDesc  = "Fajita TFA9894 Stage-1 Diagnostic Driver"

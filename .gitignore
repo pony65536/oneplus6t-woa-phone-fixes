@@ -1,0 +1,8 @@
+*.pfx
+*.cer
+*.pvk
+*.etl
+*.dmp
+*.zip
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+{
+  "purpose": "MicFix6 miniport binary patch (PROPOSEDATAFORMAT 0x40 class template fix); generates patched qcaudminiport850.sys from user's own Qualcomm/OnePlus copy; vendor .sys not included",
+  "files": {
+    "build_micfix6_miniport.py": {
+      "size": 4977,
+      "sha256": "2f7ad6ded3eab9efa43049bc5cec727b9f9da3857ecfc916ee52488e706ee25d"
+    },
+    "micfix6_patch.json": {
+      "size": 359,
+      "sha256": "af78ad6919f7505b91009f09b762d156f4cd3f2e7cdead9bde3c9178273c8b64"
+    }
+  }
+}

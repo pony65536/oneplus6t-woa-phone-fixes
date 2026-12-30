@@ -1,0 +1,26 @@
+NOTICE
+
+本仓库包含针对 OnePlus 6T (fajita, SDM845) 在 Windows on ARM 上音频输出与内置麦克风采集的研究性代码与文档。
+
+1. 自写部分（tfa9894.sys 源码/数据生成器/构建脚本、volbridge.cs、原生 ARM64 TfaVolumeService、工具脚本、文档，
+   以及麦克风部分的 MicFix6/QCAUD 补丁脚本、MicIn4 INF 生成脚本、ACSP 麦克风 ACDB 补丁脚本、
+   探针代码与调查文档）以 MIT 许可发布（见 LICENSE）。
+
+2. NXP TFA9894 初始化序列/寄存器协议参考自 NXP tfa98xx 驱动（Linux 内核，GPLv2 派生，
+   来源如 LineageOS kernel 的 sound/soc/codecs/tfa* 目录）。本仓库未复制其源代码，
+   仅依据其寄存器/位域定义与初始化流程的公开信息重写了独立实现；如认为需要，
+   相关衍生部分同样可按 GPLv2 理解，使用方自行评估。
+
+3. 厂商二进制（不得作为本仓库内容再分发）：
+   - Qualcomm/OnePlus 的 qcaudminiport850.sys、qcauddev850.sys、qcadcm850.sys、qcslimbus850.sys、qcwdsp850.mbn、
+     qcacsp/acdb (ACDB 校准数据库，含 WinRef 参考包与基于其修改的 Mic1ADC4 等)
+   - NXP/原厂的 TFA9894 容器数据（tfa98xx 容器、DSP patch 等，通过本机设备文件抽取出的小段数据被编译进
+     tfa9894_data.h，属为互操作目的提取的配置数值）
+   仓库内不包含上述原厂二进制文件；SlotFix2 / ACSP-WinRef-I2S / ACSP-Mic1ADC4 / MicFix6 仅提供补丁/生成脚本与哈希
+   （MicIn4/TrimWave2 的扩展 INF 文本与相应签名 CAT 除外，其为自写配置且不含厂商二进制），
+   由用户在自己的设备副本上生成驱动包。
+
+4. 调查文档（docs/MIC-INVESTIGATION-20261223.zh-CN.md 等）记录了通过公开资料与对私有驱动的静态分析/
+   运行跟踪得到的偏移、哈希与行为描述，仅供互操作研究参考。
+
+5. 商标归各自所有者所有。本项目与 OnePlus、Qualcomm、NXP、Microsoft 无关，未获其认可。

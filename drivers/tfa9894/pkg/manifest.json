@@ -1,0 +1,85 @@
+{
+  "offline_only": true,
+  "phone_writes": false,
+  "kernel_reused": true,
+  "sys_iat": {
+    "ntoskrnl.exe": [
+      "DbgPrintEx",
+      "ExAllocatePool2",
+      "ExFreePoolWithTag",
+      "KeDelayExecutionThread",
+      "MmMapIoSpace",
+      "MmUnmapIoSpace",
+      "RtlCopyUnicodeString",
+      "_vsnwprintf"
+    ],
+    "WDFLDR.SYS": [
+      "WdfLdrQueryInterface",
+      "WdfVersionBind",
+      "WdfVersionBindClass",
+      "WdfVersionUnbind",
+      "WdfVersionUnbindClass"
+    ]
+  },
+  "service_iat": {
+    "KERNEL32.dll": [
+      "CloseHandle",
+      "CompareStringOrdinal",
+      "CreateDirectoryW",
+      "CreateEventW",
+      "CreateFileW",
+      "DeviceIoControl",
+      "ExitProcess",
+      "GetEnvironmentVariableW",
+      "GetFileAttributesW",
+      "GetFileSize",
+      "GetLastError",
+      "GetLocalTime",
+      "GetTickCount64",
+      "SetEndOfFile",
+      "SetEvent",
+      "SetFilePointer",
+      "WaitForMultipleObjects",
+      "WideCharToMultiByte",
+      "WriteFile",
+      "lstrcatW",
+      "lstrcmpiW",
+      "lstrcpyW",
+      "lstrlenW"
+    ],
+    "ADVAPI32.dll": [
+      "RegGetValueW",
+      "RegisterServiceCtrlHandlerExW",
+      "SetServiceStatus",
+      "StartServiceCtrlDispatcherW"
+    ],
+    "ole32.dll": [
+      "CoCreateInstance",
+      "CoInitializeEx",
+      "CoTaskMemFree",
+      "CoUninitialize",
+      "PropVariantClear"
+    ],
+    "USER32.dll": [
+      "wsprintfW"
+    ]
+  },
+  "files": {
+    "tfa-volume-svc.exe": {
+      "bytes": 13288,
+      "sha256": "6792345def5c777dbc512bcc9f13933fa3f5c1645e84bc2032f0d6d95c23e60f"
+    },
+    "tfa9894.cat": {
+      "bytes": 2969,
+      "sha256": "8a3e4fc75fe35461fcd9ee1bbc699cf7a5ef3a2600e5670ad484dc3de63eff8a"
+    },
+    "tfa9894.inf": {
+      "bytes": 1977,
+      "sha256": "367a7a695842590d663fa90842ff7e84b0f48c73eb5853c75cb41fe601050431"
+    },
+    "tfa9894.sys": {
+      "bytes": 30696,
+      "sha256": "56bce51faf22005652d44467047638ea0c9f566d5182f5b62fd255c40513fd07"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "source_package": "ACSP-WinRef-I2S-Mic1",
+  "driver_version": "12/25/2026,1.0.10730.0017",
+  "status": "offline candidate; routing and capture not yet verified",
+  "patch": {
+    "input_sha256": "2ac3f6a5bf961de85a80eb1fa6cee900dc5b22992e6f46752a6730fff60b1314",
+    "output_sha256": "3a42948978a38fbb9582433591a65f952bfb3024aa29d067d39c5db878a9233f",
+    "new_codec_id": "0x20103",
+    "new_codec_config_offset": "0x1a60",
+    "new_name_offset": "0x1b0c",
+    "source_codec_id": "0x20102",
+    "new_micbias": 1,
+    "new_micbias_mv": 2700,
+    "changed_template_dwords": [
+      8,
+      24,
+      132
+    ],
+    "old_datapool_preserved": true
+  },
+  "files": {
+    "Bluetooth_cal.acdb": {
+      "size": 112834,
+      "sha256": "b7fac0fdc92105a85dd6d1769bc51b44faa93ef8753bdb9ce4ca91a48eda7dd7"
+    },
+    "Codec_cal.acdb": {
+      "size": 9000,
+      "sha256": "3a42948978a38fbb9582433591a65f952bfb3024aa29d067d39c5db878a9233f"
+    },
+    "General_cal.acdb": {
+      "size": 153447,
+      "sha256": "06b9a0f6ac659729e452c27ed6c9abb7dd22d72875c39d15b88b5725f338ac89"
+    },
+    "Global_cal.acdb": {
+      "size": 13211,
+      "sha256": "2551043ab638a88d4e5f087c5162c30fa6e869add82e4289259d7e82c1e92197"
+    },
+    "Handset_cal.acdb": {
+      "size": 298028,
+      "sha256": "5a85d38e64a244dda7d9b4d9aa316cee0e010f5a7e45b61e4a58478842d349fa"
+    },
+    "Hdmi_cal.acdb": {
+      "size": 13709,
+      "sha256": "f04b9e834d80dd21087ac4731846a73a662207460c96114dcd9f059d365369b6"
+    },
+    "Headset_cal.acdb": {
+      "size": 357338,
+      "sha256": "c5904a9296d765e0365e06a7365388b6fdf3594e4179dbbc348142c1f9edf76d"
+    },
+    "qcacsp_mtp850_winref_i2s_mic1adc4.cat": {
+      "size": 6192,
+      "sha256": "b9ced63e9d45c5a150988c37dc4ddcdedf5913ce231f57bf2ce558d4e92a4360"
+    },
+    "qcacsp_mtp850_winref_i2s_mic1adc4.inf": {
+      "size": 6430,
+      "sha256": "3dec50468d18e0f7821aa8691613a0e7d3c5b658c8ca7d146916da80745e74aa"
+    },
+    "Speaker_cal.acdb": {
+      "size": 307674,
+      "sha256": "bafe05ddfc06ca77996ec28371b3d997327ad6840aa4d3415c70850f6d5255e1"
+    },
+    "workspaceFile.qwsp": {
+      "size": 196564,
+      "sha256": "fdd4e144d32d1a9a94763bc762be249c38a5d1bd35a235e7fad8058c85370cc6"
+    }
+  }
+}

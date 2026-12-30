@@ -1,0 +1,21 @@
+{
+  "purpose": "MicIn4 extension INF: TopologyMicIn/WaveMicIn + MicHeadset (COMMUNICATIONS trimmed, DeviceID 0x04, no MicArray1); derived from polaris qcaudminiportCLS_Extension850.inf lines",
+  "files": {
+    "build_micin_v3.py": {
+      "size": 5615,
+      "sha256": "3b7a8b6b13a35f436698b68076992bc4d4e3b487fc14d942ea29c90f88224429"
+    },
+    "build_micin_v4.py": {
+      "size": 4207,
+      "sha256": "c17cfe11273686e5f4ba8616978f2818c6e2cd4cceab2d840e4e20fb3b5ee231"
+    },
+    "qcaudminiport_fajita_micin4.cat": {
+      "size": 2216,
+      "sha256": "b579584dba52b43d49dd6f9d8a0bb55d996bffc6043d973acfe98954a4dfccd7"
+    },
+    "qcaudminiport_fajita_micin4.inf": {
+      "size": 22829,
+      "sha256": "af2d8b6334cd2bf37ed75beddf55c8a73bb524b863d85b492f4cf0f45e14a908"
+    }
+  }
+}

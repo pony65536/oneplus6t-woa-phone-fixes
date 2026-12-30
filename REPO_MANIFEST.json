@@ -1,0 +1,210 @@
+{
+ ".gitignore": {
+  "bytes": 63,
+  "sha256": "9608d6ba59a8f4c04bc0145230268529fc6f88da9bcfa1f498a9565358a3931b"
+ },
+ "LICENSE": {
+  "bytes": 1095,
+  "sha256": "fa654d6e00cc84fbe8439241f7d75b4981b42b2160e6e0fa010285736cac9263"
+ },
+ "NOTICE": {
+  "bytes": 2042,
+  "sha256": "23f40efc7e57fdd73cb2c1f1804b33a8a275aa78544340cb984d884280853244"
+ },
+ "README.md": {
+  "bytes": 3009,
+  "sha256": "6b6481c7df8a0684a8ba17573eb503ba8752c0c25114964c367edb188bc24ca8"
+ },
+ "drivers/acsp-mic1adc4/build_acsp_mic1.py": {
+  "bytes": 5938,
+  "sha256": "eed1fe569a67242926d3788c5bd6b34eb4c47ef5ea5b441da982690f99083f6c"
+ },
+ "drivers/acsp-mic1adc4/build_acsp_mic1_adc4.py": {
+  "bytes": 5782,
+  "sha256": "1be8c1ce4a40d7a021d4d9bcc8fdb5b8e48481c086c927a5d8706cf7d9b8bd22"
+ },
+ "drivers/acsp-mic1adc4/manifest.json": {
+  "bytes": 2287,
+  "sha256": "783ec02d425a4808fc739a73e226443d1d6bfad92f68152ce85e8718b67f1167"
+ },
+ "drivers/acsp-winref-i2s/build_acsp_winref_i2s.py": {
+  "bytes": 4732,
+  "sha256": "0b1742754658f285fd258a334921b2ef7f2c5f27d8eee919b9e0eab1d40f3cac"
+ },
+ "drivers/acsp-winref-i2s/manifest.json": {
+  "bytes": 1998,
+  "sha256": "f9a37c1e28926c9779b115f0b2121e9b0ab1851697b23af3871833969e7dccbe"
+ },
+ "drivers/acsp-winref-i2s/qcacsp_mtp850_winref_i2s.cat": {
+  "bytes": 6190,
+  "sha256": "b13c280eb811442e4a311fc3b59394fee394c68c9923c36574c6133063929e39"
+ },
+ "drivers/acsp-winref-i2s/qcacsp_mtp850_winref_i2s.inf": {
+  "bytes": 6230,
+  "sha256": "ead9f2702ad1d26f36ea9be95fe647d277a4d43bb7642d9c5b2fb0e0362ea6d9"
+ },
+ "drivers/micfix6/build_micfix6_miniport.py": {
+  "bytes": 5062,
+  "sha256": "93f56c6601a1eb15a9262896340b0c1d9f3e74b081f58f4a85fdf9545c41fb16"
+ },
+ "drivers/micfix6/manifest.json": {
+  "bytes": 507,
+  "sha256": "d93b6b3ebaa69263bb81569dcadc47ddd0f10ddc91d4b598ff2433abea07ff30"
+ },
+ "drivers/micfix6/micfix6_patch.json": {
+  "bytes": 359,
+  "sha256": "af78ad6919f7505b91009f09b762d156f4cd3f2e7cdead9bde3c9178273c8b64"
+ },
+ "drivers/miniport-micin4/build_micin_v3.py": {
+  "bytes": 5606,
+  "sha256": "27d2e41f0a7f617c562558adfa97784ed0f9687e394a998c0c207a0bad39c0d7"
+ },
+ "drivers/miniport-micin4/build_micin_v4.py": {
+  "bytes": 4197,
+  "sha256": "90681c62e966b5ebe26f8c6d30bcf9fd96acb16a053c23200abd8378a4266c8a"
+ },
+ "drivers/miniport-micin4/manifest.json": {
+  "bytes": 807,
+  "sha256": "8e53429d6912007613b10c730e8f022121a3838eb9c266f37139cca04b9ad410"
+ },
+ "drivers/miniport-micin4/qcaudminiport_fajita_micin4.cat": {
+  "bytes": 2216,
+  "sha256": "b579584dba52b43d49dd6f9d8a0bb55d996bffc6043d973acfe98954a4dfccd7"
+ },
+ "drivers/miniport-micin4/qcaudminiport_fajita_micin4.inf": {
+  "bytes": 22829,
+  "sha256": "af2d8b6334cd2bf37ed75beddf55c8a73bb524b863d85b492f4cf0f45e14a908"
+ },
+ "drivers/miniport-trimwave2/build_speaker_trimwave2.py": {
+  "bytes": 2852,
+  "sha256": "b862efb3916cdb9a708b28d0afaf48595da1629bd418b4fd4cb88a60e0f29266"
+ },
+ "drivers/miniport-trimwave2/manifest.json": {
+  "bytes": 744,
+  "sha256": "c97bc5db24a473d72e585a7685aa9e241af728802210253ef455aba42258faff"
+ },
+ "drivers/miniport-trimwave2/qcaudminiport_fajita_speaker_trimwave2.cat": {
+  "bytes": 2226,
+  "sha256": "59e6d8be951bfe4ec74b45901713a1a5104a875adb8b443d3ae5c4d5bb3301fb"
+ },
+ "drivers/miniport-trimwave2/qcaudminiport_fajita_speaker_trimwave2.inf": {
+  "bytes": 12638,
+  "sha256": "61e4c4f5e5285bef54201a1902ff75c6b1430374b9c4ed68d6f1dfb73e1be830"
+ },
+ "drivers/slotfix2/build_slotfix2_pkg.py": {
+  "bytes": 6965,
+  "sha256": "ea7b7023767d2daf9dcd21cbecf5e21128dcfd0ebab0f7a1d91f8d623890505a"
+ },
+ "drivers/slotfix2/manifest.json": {
+  "bytes": 1695,
+  "sha256": "bcbe339edae9f9c57c11f7d4114ea978ef3eb6a376b422c54977e2ea37e69f19"
+ },
+ "drivers/tfa9894/build_tfa9894.py": {
+  "bytes": 8672,
+  "sha256": "93f4efc1be12c205f314c5967733b6b4345632dda98b4b8c2aaba9e98134c7f4"
+ },
+ "drivers/tfa9894/gen_data.py": {
+  "bytes": 1647,
+  "sha256": "25350f39c68924c229ad0a03ebcc9b7a375ed025da7f438cd260d5a65177429e"
+ },
+ "drivers/tfa9894/pkg/manifest.json": {
+  "bytes": 2057,
+  "sha256": "b0f79f9f61cda79bc04e0b6e0be34ce930d84e7f6479a6eedd70da13e1c22130"
+ },
+ "drivers/tfa9894/pkg/tfa-volume-svc.exe": {
+  "bytes": 13288,
+  "sha256": "6792345def5c777dbc512bcc9f13933fa3f5c1645e84bc2032f0d6d95c23e60f"
+ },
+ "drivers/tfa9894/pkg/tfa9894.cat": {
+  "bytes": 2969,
+  "sha256": "8a3e4fc75fe35461fcd9ee1bbc699cf7a5ef3a2600e5670ad484dc3de63eff8a"
+ },
+ "drivers/tfa9894/pkg/tfa9894.inf": {
+  "bytes": 1977,
+  "sha256": "367a7a695842590d663fa90842ff7e84b0f48c73eb5853c75cb41fe601050431"
+ },
+ "drivers/tfa9894/pkg/tfa9894.sys": {
+  "bytes": 30696,
+  "sha256": "56bce51faf22005652d44467047638ea0c9f566d5182f5b62fd255c40513fd07"
+ },
+ "drivers/tfa9894/tfa9894.c": {
+  "bytes": 38249,
+  "sha256": "675aff451326d14737b922dd536ff9e026b8d0965f6fdfed575e622b74f79273"
+ },
+ "drivers/tfa9894/tfa9894.inf": {
+  "bytes": 1977,
+  "sha256": "367a7a695842590d663fa90842ff7e84b0f48c73eb5853c75cb41fe601050431"
+ },
+ "drivers/tfa9894/tfa9894_data.h": {
+  "bytes": 12062,
+  "sha256": "bb35262b3f2f2fe866036ca16c1f3d1b0d30a07b5ac30aa4048957d0adfd7cd5"
+ },
+ "drivers/tfa9894/volbridge.cs": {
+  "bytes": 10948,
+  "sha256": "671d28f658ba6110767a47bdd2a07f83a73d163de21485f253ab7740ce9887ce"
+ },
+ "drivers/tfa9894/volume-service/build.py": {
+  "bytes": 2115,
+  "sha256": "c12be9953e205054a08602cc186217b0bbf32ac284d9344a07a6022a58c1fd44"
+ },
+ "drivers/tfa9894/volume-service/install.ps1": {
+  "bytes": 3519,
+  "sha256": "6e124ede17bd15ffa323be7549183796ebc8095fdbf4bac6e4cc6a3d5e563a0f"
+ },
+ "drivers/tfa9894/volume-service/tfa-volume-svc.c": {
+  "bytes": 17975,
+  "sha256": "4399426e4816ca43375ee27b3424b839655f4d28c997b4aad927cdc38a4e4b36"
+ },
+ "drivers/tfa9894/volume-service/volume-service-test.cs": {
+  "bytes": 4959,
+  "sha256": "08c4c153abbc7eef024f9996c981092099efc7619ba8015ea13678400acb8902"
+ },
+ "drivers/tfadiag/build_tfadiag.py": {
+  "bytes": 9711,
+  "sha256": "6e3a2f3fd84ca691996f6cf2093a5d5927f55e3841ee78091d22f742cd3f700a"
+ },
+ "drivers/tfadiag/tfadiag.c": {
+  "bytes": 21852,
+  "sha256": "c6f8e15000c3d67db149e61307fd79e6bf567b903922f36d4c031140915454dc"
+ },
+ "drivers/tfadiag/tfadiag.inf": {
+  "bytes": 1318,
+  "sha256": "4e8c32b6cbd80c688fc2dd96ac08ce36b56aeeedf1c5cd678583e77c8080931d"
+ },
+ "platform/acpi/README.md": {
+  "bytes": 903,
+  "sha256": "0e6f798c82b9c4a041e621dae5bbc8e396da6f2e7e19d5cd41296c6970ac6ba1"
+ },
+ "platform/acpi/i2c5_tfa0_ssdt.aml": {
+  "bytes": 307,
+  "sha256": "a8196be437d6856838fda1b31e4712a9d9377a929e36867194c43972f5a2da59"
+ },
+ "platform/acpi/i2c5_tfa0_ssdt.asl": {
+  "bytes": 4024,
+  "sha256": "68afd959287ff6a3046780b6f40bb2af2cefd5996fef493c9d5faa0d2221898c"
+ },
+ "tools/tests/capture_probe2.cs": {
+  "bytes": 8191,
+  "sha256": "d0e77a53c6935aeb49f60edccb7d96a2acdda69d97dc4805ae04ebdc2de92d89"
+ },
+ "tools/tests/play_test.ps1": {
+  "bytes": 193,
+  "sha256": "2dac2b4d79234ac1c9c12dea64c365835c77d1b757483faff5f8fdb5c0468c83"
+ },
+ "tools/tests/playmon.cs": {
+  "bytes": 10800,
+  "sha256": "309a725ad37c7553e73afb5f0c63172515f50e6fa6fc380084e5bbd7e986c01a"
+ },
+ "tools/tests/tfa_test.cs": {
+  "bytes": 3390,
+  "sha256": "b28ad1b5bf160d9282d3ab621dd0dd3f31d33bfce337f71deb63b2f6ac1a3f01"
+ },
+ "tools/tests/volcheck.cs": {
+  "bytes": 3859,
+  "sha256": "5831d791d56aa43dc6340011dbd9121554d714222239819ff685d870dc752901"
+ },
+ "tools/uninstall_audio_stack.ps1": {
+  "bytes": 2818,
+  "sha256": "34178fc53485cfb6e0d7cb4fbbcb16623690031996fddb4402f1300caf1d63e0"
+ }
+}
